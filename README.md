@@ -1,5 +1,14 @@
 # STM32U585 SPI Performance Benchmark
 
+![Language](https://img.shields.io/badge/Language-Rust-CE422B)
+![MCU](https://img.shields.io/badge/MCU-STM32U585-blue)
+![Architecture](https://img.shields.io/badge/Architecture-Cortex--M33-purple)
+![Framework](https://img.shields.io/badge/Framework-Embassy-7952B3)
+![Interface](https://img.shields.io/badge/Interface-SPI%20%2F%20DMA-green)
+![Debugger](https://img.shields.io/badge/Debugger-probe--rs-orange)
+![Analysis](https://img.shields.io/badge/Analysis-Python-3776AB)
+![License](https://img.shields.io/badge/License-MIT-brightgreen)
+
 Embedded Rust benchmarking framework for comparing **blocking SPI and DMA-backed SPI** on the STM32U585.
 
 Built and tested on the **MM6108-EKH05** using **Rust, Embassy, STM32U585, DMA, Cortex-M DWT cycle counting, RTT, probe-rs, and Python-based statistical analysis**.
